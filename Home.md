@@ -6,4 +6,8 @@ Welcome to the wikitest wiki!
   - test3
 
 ## test test
-[[testpage]]
+  - [[testpage]]
+  - [[testpage2]]
+  - [[testpage3]]
+  - [[日本語ページ名のテスト]]
+
